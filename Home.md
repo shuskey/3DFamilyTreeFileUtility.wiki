@@ -1,5 +1,5 @@
 Welcome to the 3DFamilyTree wiki!
-![Screen Shot of Unity3D Demo](https://drive.google.com/file/d/0B70f_SAoxh1uZHNqUDlBTXlFWE0/view?usp=sharing)
+![Screen Shot of Unity3D Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
 
 3D Family Tree Concept and Demo – Scott Huskey		This document written on October 17, 2013
 
