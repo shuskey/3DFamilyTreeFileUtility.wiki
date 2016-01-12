@@ -2,13 +2,13 @@ Welcome to the 3DFamilyTree wiki!
 
 [Link to Screen Shot of Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
 
-[Link to Initial Demo Explanation](Initial-Demo-Explained)
-
 3D Family Tree Concept and Demo – Scott Huskey		This document written on October 17, 2013
 
 Walk, jump, and PLAY through your family history!
 
 Try it here: [Flash Demo www.shuskey.com/3dtree/](www.shuskey.com/3dtree/)
+
+[Link to Initial Demo Explanation](Initial-Demo-Explained)
 
 There is a new twist to 3D family history that has not been tapped yet.  Today 3D Family history seems to be about layering 2D charts into 3D space, or mapping out the entire family tree in 3D space as a chart.
 
