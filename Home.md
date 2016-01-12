@@ -1,4 +1,4 @@
-# Walk, Jump, and PLAY Through Your family history!
+# Walk, Jump, and PLAY Through Your Family History!
 
 [Link to Screen Shot of Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
 
