@@ -6,7 +6,7 @@ Welcome to the 3DFamilyTree wiki!
 
 Walk, jump, and PLAY through your family history!
 
-Try it here: [Flash Demo www.shuskey.com/3dtree/](www.shuskey.com/3dtree/)
+Try it here: <http://www.shuskey.com/3dtree/>.  This is a Flash App, so you may need to choose a browser that supports Flash.
 
 [Link to Initial Demo Explanation](Initial-Demo-Explained)
 
