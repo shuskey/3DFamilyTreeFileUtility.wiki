@@ -1,4 +1,4 @@
-October 2012:
+**October 2012:**
 
 I was recently asked to be a Boy Scout Merit Badge Counselor for the new “Game Design” merit badge. This was very interesting to me because of my background in game design. I developed and sold several computer games back in the 80’s for the Atari ST and the Apple II (Yeah pretty 8-bit retro, for sure!).
 
@@ -10,5 +10,5 @@ Unity has an awesome “Asset Store” modeled after the Apple “App Store”. 
 
 “Family History” was whispered in my ear one day (Oct 10 2013), and then light broke through the next day (Oct 11 2013) when I started creating a static demo of a 3D Family Tree world that my avatar could walk and jump through.
 
-Are you still reading? More recent updates are available.
+**Are you still reading?** More recent updates are available.
 [Check out my Change Log/Journal](Change-Log).
