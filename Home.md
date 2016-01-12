@@ -1,7 +1,7 @@
 # Walk, jump, and PLAY through your family history!
 
 [Link to Screen Shot of Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
-
+![Screen Shot of early Demo](blob:https%3A//drive.google.com/d7674af3-c3fd-4632-8b23-03fe408c2890)
 3D Family Tree Concept and Demo – by Scott Huskey
 
 Try an early prototype here: <http://www.shuskey.com/3dtree/>.  This is a Flash App, so you may need to choose a browser that supports Flash.
