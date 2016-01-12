@@ -8,6 +8,5 @@ Unity has an awesome “Asset Store” modeled after the Apple “App Store”. 
 
 “Family History” was whispered in my ear one day (Oct 10 2013), and then light broke through the next day (Oct 11 2013) when I started creating a static demo of a 3D Family Tree world that my avatar could walk and jump through.
 
-Are you still reading? 
-
-[Check out my Change Log/Journal)[Change-Log]
+Are you still reading? More recent updates are available.
+[Check out my Change Log/Journal](Change-Log).
