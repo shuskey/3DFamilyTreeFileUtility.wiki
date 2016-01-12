@@ -1,4 +1,4 @@
-Changes Explained - This may also read like a Journal - Sorry.
+Changes Explained - This may also read like a Journal
 
 **January 2015 update:**
 
