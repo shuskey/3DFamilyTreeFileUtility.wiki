@@ -2,6 +2,8 @@ Welcome to the 3DFamilyTree wiki!
 
 [Link to Screen Shot of Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
 
+[Link to Initial Demo Explanation](Initial-Demo-Explained)
+
 3D Family Tree Concept and Demo – Scott Huskey		This document written on October 17, 2013
 
 Walk, jump, and PLAY through your family history!
