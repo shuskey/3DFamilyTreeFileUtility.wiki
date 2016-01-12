@@ -1,0 +1,1 @@
+Changes explained - This may also ready like a Journal - Sorry.
